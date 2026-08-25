@@ -2,9 +2,10 @@
 
 **Program radios over Bluetooth LE — works with CHIRP.**
 
-**The best of both worlds**: the wireless convenience of the vendor's
-ODMaster app with **CHIRP's local, file-based mass editing** — no cable,
-no account, no cloud. Concretely:
+**The best of both worlds**: the wireless convenience of ODMaster app with
+**CHIRP's local, file-based mass editing** — no cable, no account, no cloud.
+
+In essence:
 
 - **Bluetooth-enabled radios** (TIDRADIO TD-H8 3rd gen, TD-H3): nothing to
   buy at all — no cable, no dongle, no vendor app, no cloud account. The
@@ -13,7 +14,7 @@ no account, no cloud. Concretely:
   dongle: `radioble bridge` turns the BLE link into a serial port, so you get
   **CHIRP's full mass-editing of channels and settings, wirelessly**.
 
-Instead of typing channels into a phone app that requires an account,
+Instead of typing channels into ODMaster that requires an account,
 keeps your lists in the vendor's cloud and only talks to its own curated
 device list, you edit a plain **CSV in any spreadsheet**
 (CHIRP-compatible), validate it, and write it in seconds — plus offline
